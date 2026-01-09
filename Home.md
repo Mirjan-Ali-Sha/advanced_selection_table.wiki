@@ -6,6 +6,16 @@ Advanced Selection Table enhances your QGIS workflow by providing a powerful two
 
 <img src="https://github.com/Mirjan-Ali-Sha/advanced_selection_table/blob/main/icons/icon.png" width="150" alt="Screenshot">
 
+---
+## 📹 Video Tutorials
+
+<div align="center">
+
+### Example Use
+<img src="https://github.com/Mirjan-Ali-Sha/advanced_selection_table/blob/main/resources/Advance Selection Table.gif" width="600" alt="Installation Tutorial"/>
+
+</div>
+
 ## Key Features
 
 - **Two-Tier Selection System**:
