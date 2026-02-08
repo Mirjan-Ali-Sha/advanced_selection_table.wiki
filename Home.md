@@ -87,7 +87,7 @@ This plugin is released under the GNU General Public License v2.0 (GPLv2).
 
 **Author**: Mirjan Ali Sha  
 **Email**: mastools.help@gmail.com  
-**Bug Tracker**: [GitHub Issues](https://github.com/Mirjan-Ali-Sha/advanced-selection-table/issues)
+**Bug Tracker**: [GitHub Issues](https://github.com/Mirjan-Ali-Sha/advanced_selection_table/issues)
 
 ---
 *Developed for professional GIS workflows.*
